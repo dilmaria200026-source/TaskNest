@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="estilos/TaskNest.css" rel="stylesheet" type="text/css">
+        <script src="codigo/TaskNest.js" defer></script>
+        <title>
+            TaskNest
+        </title>
+    </head>
+    <body>
+        <div class="sesioniniciada">
+            <div class="menuprincipal">
+
+            <div class="logo">
+               <div class="imglog"><img src="imagenes/logo pag/logo.png" width="38"></div>
+               <div class=textlog"><a href="index.html" class="nombrepag">TaskNest</a></div>
+            </div>
+            <div class="botones">
+                <button class="boton">🏠︎ Inicio</button>
+                <button class="boton">☑ Mis tareas</button>
+                <button class="boton">📆 Calendario</button>
+                <button class="boton">🕭 Recordatorio</button>
+                <button class="boton">📊 Estadistica</button>
+            </div>
+            <div class="registotareas">
+                <h1> Organiza tu día</h1>
+                <p> Planifica, organiza y cumple tus metas</p>
+                <button id="registro" class="nuevatarea"> + Nueva tarea </button>
+            </div>
+            </div>
+
+            <div class="agrega" id="formulario">
+                <form id="taskForm">
+                    <p class="titulo_form">Agrega nueva tarea</p>
+                    <div class="formulario_tarea">
+                    <input id="taskName" class="tarea_nueva" type="text" placeholder="¿Qué necesitas hacer">
+                    <span class="prioridad_tarea">Prioridad</span>
+                    <select class="tarea_prioridad" id="taskPriority">
+                        <span class="prioridad_tarea">Prioridad</span>
+                        <option value="normal">Normal</option>
+                        <option value="media">Media</option>
+                        <option value="alta">Alta</option>
+                    </select>
+                    <span class="entrega_tarea">Fecha</span>
+                    <input   class="tarea_fecha" id="taskDate" type="date">
+                    </div>
+                    <button class="boton_entregar" type="submit">Agregar</button>
+                </form>
+                </div>
+             <div class="contenido">
+                <div class="panelinicio">
+                    <span class="tareas">📓Total tareas</span>
+                    <span class="tareas">✔️ Completadas</span>
+                    <span class="tareas">🕒 pendientes</span>
+                    <span class="tareas">‼️ importantes</span>
+                </div>
+
+        </div>
+        </div>
+        <div id="taskList">
+            <h2>Tareas</h2>
+        </div>
+        
+    </body>
+</html>

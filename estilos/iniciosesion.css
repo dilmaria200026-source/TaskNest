@@ -1,0 +1,141 @@
+body {
+    background-color: rgb(242, 203, 246);
+    height: 100vh;
+}
+* {
+    box-sizing: border-box;
+}
+
+.nombrepag {
+    text-decoration: none;
+}
+.logo{
+   display: flex;
+   align-items: center;
+}
+.iniciosesion {
+    color: black;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    border-bottom: solid;
+    border-width: 1px;
+    padding-bottom: 15px;
+    text-decoration: line;
+}
+.login {
+    border: solid;
+    border-radius: 10px;
+    border-width: 1px;
+    padding: 0;
+    align-items: center;
+    text-align: center;
+    margin: auto;
+    width: 320px;
+    box-shadow: 0 0 3px 5px rgb(168, 133, 159);
+    background-color: rgb(235, 227, 242);
+}
+.login .username {
+    color: rgb(70, 70, 70);
+    text-decoration: underline;
+    margin: 20px;
+}
+.cuadroemail {
+    margin: 1px;
+    border-color:transparent;
+    border-bottom: solid;
+    border-width: 1px;
+    padding: 4px;
+    background-color: rgb(235, 227, 242);
+}
+.login .password {
+    color: rgb(70, 70, 70);
+}
+.cuadropasword {
+    margin: auto;
+    border-color:transparent;
+    border-bottom: solid;
+    border-width: 1px;
+    display: flex;
+    flex-direction: column; 
+    padding: 5px;
+     background-color: rgb(235, 227, 242);
+}
+.login .botoninicio {
+    display: flex;
+    gap: 5px;
+    margin: 20px;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.ingresar{
+    border-radius: 10px;
+    border-width: 1px;
+    padding: 5px;
+    background-color: rgb(109, 66, 149);
+    color: white;
+}
+.ingresar:active{
+    transform: scale(0.85);
+}
+
+.recuperarcontraseña {
+    font-size: 10px;
+    color: black;  
+}
+.divisor-or {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #000000; 
+  font-family: sans-serif;
+  margin: 40px auto;
+  width: 300px;
+}
+
+.divisor-or::before,
+.divisor-or::after {
+  content: "";
+  border-bottom: 1px solid #000000; 
+  flex: 1;
+}
+
+.divisor-or:not(:empty)::before {
+  margin-right: .5em; 
+  align-items: center;
+}
+
+.divisor-or:not(:empty)::after {
+  margin-left: .5em; 
+}
+
+.google-btn{
+  display: flex;
+  align-items: center;
+  text-align: center;
+  gap: 10px; 
+  padding: 10px 15px;
+  border: solid;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: rgb(255, 228, 248);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  margin: auto;
+}
+
+.google-btn img {
+  display: block;
+}
+.google-btn:active {
+     transform: scale(0.9);
+}
+@media (max-width: 768px) {
+    .login {
+        margin: auto !important;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+    
+    }
+}

@@ -1,0 +1,179 @@
+body {
+  background-color: rgb(249, 241, 253);
+
+}
+
+.menuprincipal {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 30px;
+    border-right: solid;
+    border-width: 1px;
+    height: 100vh;
+    width: 150px;
+    margin-top: 5px;
+    background-color:  rgb(249, 241, 253);
+}
+.menuprincipal .logo {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+.nombrepag {
+    text-decoration: none;
+}
+.menuprincipal .botones {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-decoration: none;
+    align-items: start;
+}
+
+.boton {
+    padding: 10px;
+    border:none;
+    background-color:  rgb(249, 241, 253);
+    cursor: pointer;
+}
+.boton:active {
+    transform: scale(0.9);
+    background-color: rgb(234, 217, 249);
+    border-radius: 6px;
+}
+.boton.activo {
+    background-color: rgb(236, 215, 250);
+    margin-left: 5px;
+    margin-right: 10px;
+    border-radius: 6px;
+}
+.registotareas{
+    font-size: 10px;
+    margin-right: 10px;
+    margin-left: 10px;
+    border: solid;
+    border-width: 1px;
+    border-radius: 6px;
+    border-color: rgb(243, 232, 254);
+    background-color: rgb(243, 232, 254);
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding: 1em;
+}
+.nuevatarea {
+    border-radius: 6px;
+    border-width: 1px;
+    background-color: rgb(166, 97, 231);
+    border-color: rgb(166, 97, 231);
+    color: white;
+    align-items: center;
+}
+.nuevatarea:active{
+    transform: scale(0.9);
+}
+.sesioniniciada {
+  display: flex;
+  align-items:start;
+  gap: 15px;
+}
+.sesioniniciada .contenido {
+    margin-top: 150px;
+    margin-left: 30px;  
+}
+.panelinicio{
+    display: flex;
+    gap: 35px;
+    margin: auto;
+}
+.tareas {
+    border-radius: 6px;
+    border: solid;
+    padding: 10px;
+    width: 200px;
+    align-items: center;
+    border-color: rgb(235, 220, 249);
+    background-color: rgb(216, 183, 247);
+
+}
+.agrega{
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    justify-content: center;
+    align-items: center;
+    background: rgb(240, 218, 243);
+    border-radius: 15px;
+    box-shadow: 0 0 0 100vmax rgba(0,0,0,.8);
+    padding: 2em;
+    width: 200px;
+    z-index: 1000;
+    text-align: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.agrega.visible {
+    opacity: 1;
+    visibility: visible;
+}
+.formulario_tarea{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    margin: auto;
+}
+.titulo_form{
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    margin-top: 5px;
+}
+.tarea_nueva{
+    border-radius: 5px;
+    width: 200px;
+    border: solid;
+    border-width: 1px;
+    padding: 5px;
+}
+.tarea_prioridad{
+    border-radius: 5px;
+    width: 200px;
+    border: solid;
+    border-width: 1px;
+    padding: 5px;
+}
+.tarea_fecha{
+    border-radius: 5px;
+    width: 200px;
+    border: solid;
+    border-width: 1px;
+    padding: 5px;
+}
+.prioridad_tarea{
+    display: flex;
+    text-align: start;
+    font-size: 12px;
+    font-family:Arial, Helvetica, sans-serif;
+    color: black;
+}
+.entrega_tarea{
+    display: flex;
+    text-align: start;
+    font-size: 12px;
+    font-family:Arial, Helvetica, sans-serif;
+    color: black;
+}
+.boton_entregar {
+    background-color: rgb(192, 139, 242);
+    margin-top: 10px;
+    align-items: center;
+    text-align: center;
+    border-color: rgb(231, 215, 245);
+    border-radius: 8px;
+    width: 150px;
+    padding: 5px;
+}

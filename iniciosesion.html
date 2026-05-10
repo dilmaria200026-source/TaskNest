@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+            Iniciar sesión
+        </title>
+        <link href="estilos/iniciosesion.css" rel="stylesheet" type="text/css">
+        <script type="module" src="codigo/iniciarsesion.js" defer></script>
+    </head>
+    <body>
+          <header>
+            <div class="logo">
+               <div class="imglog"><img src="imagenes/logo pag/logo.png" width="38"></div>
+               <div class=textlog"><a href="index.html" class="nombrepag">TaskNest</a></div>
+            </div>
+          </header>
+        <p class="iniciosesion"> Inicia sesión en TaskNest</p>
+        <div class="login" id="login">
+            <form method="post">
+                <div class="username">
+                    <input type="email required"  id="correo" class="cuadroemail" placeholder="Introduce tu Email">
+                </div>
+                <div class="password">
+                    <input type="password required" id="contraseña" class="cuadropasword" placeholder="Ingrese su contraseña"></div>
+                    <div class="botoninicio">
+                    <button type="button" class="ingresar" onclick="login()">Iniciar sesión</button>
+                    <a href="#" class="recuperarcontraseña">¿Olvidaste tu contraseña?</a>
+                    </div>
+                </div>
+            </form>
+            <div class="divisor-or">
+               Or
+            </div>
+            <div class="google">
+                <button id="google-signin-button" class="google-btn">
+  <img src="imagenes/logo pag/google.png" width="25">
+  <span>Sign in with Google</span>
+</button>
+            </div>
+    </body>
+</html>
